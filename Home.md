@@ -12,6 +12,17 @@ We are in the process of doing knowledge transfer and building out this wiki to 
 - Slack channel [#ops](https://hackforla.slack.com/archives/CV7QGL66B)
 - [Ops CoP Roster](https://docs.google.com/spreadsheets/d/1byACr3srIaXtOZkxZb_ITlpqzlyYDns7gQSkmcaHo9s/)
 
+### Documentation
+#### Incubator Hosting
+Documentation can be found in the incubator repository [installation-instructions/documentation](https://github.com/hackforla/incubator/tree/installation-instructions/documentation) directory 
+* Adding-Project.md
+* Deploying-With-Incubator.md
+* Getting-Started.md
+* Installation-Instructions.md
+* Known_Common_Errors.md
+* Setting-Up-Incubator-Environment.md
+
+#### Dedicated Hosting
 
 ## Assets to be reviewed
 - Videos with Darren (our DevOps mentor)
