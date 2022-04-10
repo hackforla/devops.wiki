@@ -16,5 +16,5 @@ We are in the process of doing knowledge transfer and building out this wiki to 
 ## Assets to be reviewed
 - Videos with Darren (our DevOps mentor)
 - Documents created by Joel Parker Henderson (the first Devops CoP lead) and contributed to by members.
-- Old Google Drive
-- New Google Drive
+- [Old Google Drive](https://drive.google.com/drive/folders/1RH_2ZJs1cAY1JNqqEQwUOcyd1yqk_lvj?usp=sharing)
+- [New Google Drive](https://drive.google.com/drive/folders/1XBuLSjOEKGfeVvWluIDyPYXTKHXhYHDM?usp=sharing)
