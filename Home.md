@@ -14,13 +14,14 @@ We are in the process of doing knowledge transfer and building out this wiki to 
 
 ### Documentation
 #### Incubator Hosting
-Documentation can be found in the incubator repository [installation-instructions/documentation](https://github.com/hackforla/incubator/tree/installation-instructions/documentation) directory 
-* Adding-Project.md
-* Deploying-With-Incubator.md
-* Getting-Started.md
-* Installation-Instructions.md
-* Known_Common_Errors.md
-* Setting-Up-Incubator-Environment.md
+- Documentation can be found in the incubator repository [installation-instructions/documentation](https://github.com/hackforla/incubator/tree/installation-instructions/documentation) directory 
+  - Topics
+    * Adding-Project.md
+    * Deploying-With-Incubator.md
+    * Getting-Started.md
+    * Installation-Instructions.md
+    * Known_Common_Errors.md
+    * Setting-Up-Incubator-Environment.md
 
 #### Dedicated Hosting
 
