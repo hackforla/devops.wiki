@@ -11,6 +11,7 @@ We are in the process of doing knowledge transfer and building out this wiki to 
 - Weekly Community of Practice meetings 
 - Slack channel [#ops](https://hackforla.slack.com/archives/CV7QGL66B)
 - [Ops CoP Roster](https://docs.google.com/spreadsheets/d/1byACr3srIaXtOZkxZb_ITlpqzlyYDns7gQSkmcaHo9s/)
+- 1Password
 
 ### Documentation
 #### Incubator Hosting
