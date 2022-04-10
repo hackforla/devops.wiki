@@ -5,8 +5,11 @@ We are in the process of doing knowledge transfer and building out this wiki to 
 
 
 ### We use the following tools
-- GitHub project board
-- Weekly Community of Practice meetings
+- [GitHub project board: Project Management](https://github.com/hackforla/ops/projects/4)
+- [GitHub project board: Templates and Guides](https://github.com/hackforla/ops/projects/2)
+- [GitHub project board: Open Roles](https://github.com/hackforla/ops/projects/1)
+- Weekly Community of Practice meetings 
+- Slack channel [#ops](https://hackforla.slack.com/archives/CV7QGL66B)
 - Ops CoP Roster
 
 
