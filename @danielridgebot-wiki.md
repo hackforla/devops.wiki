@@ -1,18 +1,28 @@
-# Intro & Purpose
+# @danielridgebot
+
+## Overview
 
 _Meet Daniel_. 
 
 **Daniel Ridge** ([@danielridgebot](https://github.com/danielridgebot)) is a bot, and its repo [**check-ghpages-versions**](https://github.com/danielridgebot/check-ghpages-versions)' current function for [hackforla/ops](https://github.com/hackforla/ops) is to automatically check the dependencies for the Docker image created from [__ghpages-docker__](https://github.com/hackforla/ghpages-docker) and used by Hack for LA. (For more details, see __ghpages-docker__'s [README](https://github.com/hackforla/ghpages-docker#readme) & [wiki](https://github.com/hackforla/ghpages-docker/wiki)).
 
-> `ghpages-docker` is designed to mimic the GitHub Pages environment on a local server, and is thus pegged to the dependency versions used by GitHub Pages. When those change, the `ghpages-docker` `Dockerfile` needs to be updated, and a new image built from it and pushed to Docker Hub. The workflows in this repo periodically check those dependencies and, when GitHub Pages upgrades to a new version, open an issue in the [hackforla/ops repo](https://github.com/hackforla/ops).
+### Problem Being Solved
+
+> `ghpages-docker` is designed to mimic the GitHub Pages environment on a local server, and is thus pegged to the dependency versions used by GitHub Pages. When those change, the `ghpages-docker` `Dockerfile` needs to be updated, and a new image built from it and pushed to Docker Hub. The workflows in this repo periodically check those dependencies and, when GitHub Pages upgrades to a new version, open an issue in the [hackforla/ops](https://github.com/hackforla/ops) repo.
 
 > Specifically, there are two dependencies that need to be checked: **Ruby** and the `github-pages` **Ruby gem***. There is one workflow for each, entitled check-ghpages-version.yml and check-ruby-version.yml, respectively. The code for both is nearly identical...
 
 *A gem for Ruby is a package that provides a standard format for distributing Ruby programs and libraries. (References: [RubyGems Wiki](https://en.wikipedia.org/wiki/RubyGems), [What is a gem?](https://guides.rubygems.org/what-is-a-gem/))
 
-# Behavior
+### Value Created from Solution
 
-In Daniel's `check-ghpages-versions/.github/workflows/` ([repo subdirectory link](https://github.com/danielridgebot/check-ghpages-versions/tree/main/.github/workflows)),
+Having a bot @danielridgebot 
+- automates the process of checking the dependencies (1) Ruby and (2) the github-pages Ruby gem and saves manual labor from engineers
+- ensures the [`ghpages-docker`](https://github.com/hackforla/ghpages-docker) are up-to-date (in regards to the above 2 dependencies).
+
+### Solution (simplified explanation):
+
+In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.com/danielridgebot/check-ghpages-versions/tree/main/.github/workflows" target="_blank">repo subdirectory link</a>,
 - `check-gh-pages-version.yml`
   - _workflow runs every day at 1200 UTC_ 
   - reads the official GitHub Pages' current version** of `github-pages` gem
@@ -32,6 +42,46 @@ In Daniel's `check-ghpages-versions/.github/workflows/` ([repo subdirectory link
 
 ***Note that this means that by the time an issue is opened, the version number in the relevant text file already reflects the new version used by GitHub Pages, not the version currently used in ghpages-docker.
 
-# Steps to Resolve Issues
+### Stakeholders
+- the <a href="https://github.com/hackforla/website" target="_blank">Websites</a> team that uses the <a href="https://github.com/hackforla/ghpages-docker" target="_blank">`ghpages-docker`</a>.
 
-Follow the steps here, [How do you update ghpages-docker](https://github.com/hackforla/ghpages-docker/wiki#how-do-you-update-ghpages-docker), for more details on to resolve issues opened by Daniel. 
+### Contributing
+If you are interested in contributing, please reach out to <a href="https://github.com/ericvennemeyer" target="_blank">@ericvennemeyer</a> and/or @hackforla's <a href="https://github.com/hackforla/ops" target="_blank">Ops</a> or <a href="https://github.com/hackforla/website" target="_blank">Website</a> project manager. Thank you for being interested in improving the package!
+
+## Technical Details
+
+### Installation
+
+### Current State
+
+### Future Development
+
+### Anticipated technical outcomes
+
+### Resources/Instructions
+- <a href="https://github.com/danielridgebot" target="_blank">@danielridgebot</a>
+- <a href="https://github.com/danielridgebot/check-ghpages-versions" target="_blank">`check-ghpages-versions`</a>
+- <a href="https://github.com/hackforla/ghpages-docker" target="_blank">`ghpages-docker`</a>
+- <a href="https://github.com/hackforla/ghpages-docker#readme" target="_blank">`ghpages-docker`'s README</a>
+- <a href="https://github.com/hackforla/ghpages-docker/wiki" target="_blank">`ghpages-docker`'s Wiki</a>
+- Follow the steps here, [How do you update ghpages-docker](https://github.com/hackforla/ghpages-docker/wiki#how-do-you-update-ghpages-docker), for more details on to resolve issues opened by Daniel. 
+
+### Language
+YAML
+
+### Platform
+Docker
+
+### Automation triggers
+
+### Input required
+No input is required, although the issues created by Daniel (Output) is currently expected to be closed manually by a human.
+
+### Output
+The workflow opens an issue in `hackforla/ops` notifying the Ops team that an update of either `github-pages-gem` or `Ruby` is required.
+
+## API
+
+### Documentation
+- <a href="https://docs.github.com/en/actions/using-workflows/about-workflows" target="_blank">GitHub Actions</a>
+- <a href="https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#about-yaml-syntax-for-workflows" target="_blank">Workflow</a>
