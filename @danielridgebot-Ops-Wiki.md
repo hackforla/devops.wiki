@@ -8,7 +8,11 @@ _Meet Daniel_.
 
 ### Problem Being Solved
 
-> `ghpages-docker` is designed to mimic the GitHub Pages environment on a local server, and is thus pegged to the dependency versions used by GitHub Pages. When those change, the `ghpages-docker` `Dockerfile` needs to be updated, and a new image built from it and pushed to Docker Hub. The workflows in this repo periodically check those dependencies and, when GitHub Pages upgrades to a new version, open an issue in the [hackforla/ops](https://github.com/hackforla/ops) repo.
+> `ghpages-docker` is designed to mimic the GitHub Pages environment on a local server, and is thus pegged to the dependency versions used by GitHub Pages. When those change, the `ghpages-docker` `Dockerfile` needs to be updated, and a new image built from it and pushed to Docker Hub. 
+
+@danielridgebot's workflows in repo `check-ghpages-versions` periodically 
+- check those dependencies and, 
+- when GitHub Pages upgrades to a new version, open an issue in the [hackforla/ops](https://github.com/hackforla/ops) repo.
 
 > Specifically, there are two dependencies that need to be checked: **Ruby** and the `github-pages` **Ruby gem***. There is one workflow for each, entitled check-ghpages-version.yml and check-ruby-version.yml, respectively. The code for both is nearly identical...
 
