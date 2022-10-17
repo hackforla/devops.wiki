@@ -80,7 +80,7 @@ Docker
 [See above](https://github.com/hackforla/ops/wiki/@danielridgebot-Ops-Wiki#solution-simplified-explanation)
 
 ### Input required
-No input is required, although the issues created by Daniel (Output) is currently expected to be closed manually by a human.
+No input is required, although the issues created by Daniel (Output) is currently expected to be closed manually by a human. Follow the steps here, [How do you update ghpages-docker](https://github.com/hackforla/ghpages-docker/wiki#how-do-you-update-ghpages-docker), for more details on to resolve issues opened by Daniel. 
 
 ### Output
 The workflow opens an issue in `hackforla/ops` notifying the Ops team that an update of either `github-pages-gem` or `Ruby` is required.
