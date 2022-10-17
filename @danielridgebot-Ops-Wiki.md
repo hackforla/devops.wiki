@@ -77,7 +77,7 @@ YAML
 Docker
 
 ### Automation triggers
-[See above](https://github.com/hackforla/ops/wiki/@danielridgebot-wiki#solution-simplified-explanation)
+[See above](https://github.com/hackforla/ops/wiki/@danielridgebot-Ops-Wiki#solution-simplified-explanation)
 
 ### Input required
 No input is required, although the issues created by Daniel (Output) is currently expected to be closed manually by a human.
