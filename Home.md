@@ -24,5 +24,5 @@ We are in the process of doing knowledge transfer and building out this wiki to 
 - [Repository License Review](https://docs.google.com/spreadsheets/d/12z1oCsgqr3byQgQgzgIEOMruNRCgj7KCl3h9q7gQwMA/edit?usp=sharing) 
 
 ### Related Repos & Wikis
-- [People Depo](https://github.com/hackforla/peopledepot/wiki)
+- [People Depot](https://github.com/hackforla/peopledepot/wiki)
 - [Incubator](https://github.com/hackforla/incubator/wiki)
