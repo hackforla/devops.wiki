@@ -20,9 +20,9 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 ![image](https://user-images.githubusercontent.com/38971729/224188911-57ca69b0-7860-4e49-8171-5a1e9e0f7725.png)
 
-5. * Enter in the name of The User and click next.
+5. * Enter in the name of The User and be sure to and click on the checkbox "Provide user access to the AWS Management Console" in order to create a password for the user to use. Autogenerate the password and allow the check box for users to create a new password when signing in.
 
-![image](https://user-images.githubusercontent.com/38971729/224189094-2755c3d0-39ac-4242-8ca7-78dcd02d8490.png)
+![image](https://user-images.githubusercontent.com/38971729/224191871-8965fc30-21d3-41ca-9e19-55e88da91f30.png)
 
 6. * From here, click on the perferred permission settings for the user and click next. 
 (**Note**: When adding a new user, it is best practice to add the users to user group of ops-group)
