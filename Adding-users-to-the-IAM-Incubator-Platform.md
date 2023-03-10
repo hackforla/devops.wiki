@@ -37,7 +37,9 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 (**Note**: The "Email sign-in instructions" is utulized using Outlook or any type of email service you have on your local machine and it is recommended to send the password via Slack)
 
-9. Once the user is added in, go back to the user tab and click on the user that you have just created.
+![image](https://user-images.githubusercontent.com/38971729/224203919-df94e28d-a793-4078-84cd-d11089db63a7.png)
+
+9. Once everyhthing is complete, click on "return to users list" and click on the user that you have just created.
 
 10. On the user summary page, click on "tags".
 
