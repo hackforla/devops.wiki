@@ -1,4 +1,4 @@
-To refer to adding a user, please see link per below and scroll down to the "Creating IAM Users" to follow a step by step instructions on how to create a user.
+For reference on IAM users, go down to "Creating IAM Users" to follow a step by step instructions on how to create a user from Amazons documentation.
 
 https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_create_console
 
