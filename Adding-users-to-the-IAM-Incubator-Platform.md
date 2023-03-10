@@ -34,7 +34,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 ![image](https://user-images.githubusercontent.com/38971729/224189762-3b76ac9a-f1d7-41f3-8d01-130acbfa551a.png)
 
-8. THe User will be created. From here, you will have to send the password to the user by clicking the "show" button.
+8. The User will be created. From here, you will have to send the password to the user by clicking the "show" button.
 
 (**Note**: The "Email sign-in instructions" is utulized using Outlook or any type of email service you have on your local machine and it is recommended to send the password via Slack)
 
