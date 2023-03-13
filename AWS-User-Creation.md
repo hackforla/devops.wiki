@@ -21,6 +21,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 ![image](https://user-images.githubusercontent.com/38971729/224608953-a2161ce9-9751-472b-b300-ec64391ab99c.png)
 
 5. Enter in the name of The User and be sure to and click on the checkbox "Provide user access to the AWS Management Console" in order to create a password for the user to use. Autogenerate the password and allow the check box for users to create a new password when signing in.
+(**NOTE**: The name of the user should be in the format of "lastname"."firstname")
 
 ![image](https://user-images.githubusercontent.com/38971729/224191871-8965fc30-21d3-41ca-9e19-55e88da91f30.png)
 
