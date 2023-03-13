@@ -27,7 +27,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 6. From here, click on the perferred permission settings for the user and click next. 
 
-(**Note**: When adding a new user, it is best practice to add the users to user group of ops-group)
+(**Note**: When adding a new user, it is best practice to add the users to user group of ops-group since read only access is applied to this group)
 
 ![image](https://user-images.githubusercontent.com/38971729/224609209-4dc105b3-ceb9-4b3a-b0ba-cad9dd340c3c.png)
 
