@@ -38,7 +38,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 (**Note**: The "Email sign-in instructions" is utulized using Outlook or any type of email service you have on your local machine and it is recommended to send the password via Slack)
 
-![image](https://user-images.githubusercontent.com/38971729/224203919-df94e28d-a793-4078-84cd-d11089db63a7.png)
+![image](https://user-images.githubusercontent.com/38971729/224610007-7a87b2c8-e82f-437d-b05a-630a9675b46c.png)
 
 9. Once everyhthing is complete, click on "return to users list" and click on the user that you have just created.
 
