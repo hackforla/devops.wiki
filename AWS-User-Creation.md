@@ -44,8 +44,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 10. On the user summary page, click on "tags".
 
-![image](https://user-images.githubusercontent.com/38971729/224190267-10d4dcee-7b85-45aa-99b1-2bef32bf02fe.png)
-
+![image](https://user-images.githubusercontent.com/38971729/224610533-3ec60e78-559c-48ca-978d-3e0c755eba8c.png)
 
 11. Click on "manage tag" and click on "Add new tag" to add in the users email address and click on save changes.
 
