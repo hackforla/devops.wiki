@@ -14,7 +14,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 3. Once you have arrived at the IAM home screen, click on "User" under Access Management"
 
-![image](https://user-images.githubusercontent.com/38971729/224184770-fefba147-0bc8-4505-aef5-a79dd9335f52.png)
+![image](https://user-images.githubusercontent.com/38971729/224608758-d32e36bd-56eb-4fd7-901f-ef4fcda60b37.png)
 
 4. Click on "Add Users" at the top right of the screen 
 
