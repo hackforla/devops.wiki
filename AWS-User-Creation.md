@@ -50,7 +50,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 (**Note**: You will need to get the users email address from Google Share Drive)
 
-![image](https://user-images.githubusercontent.com/38971729/224190927-b55351d7-0180-45ea-a960-68aeb6105c36.png)
+![image](https://user-images.githubusercontent.com/38971729/224610726-da193fdb-af6e-4069-961a-05c12f8a9fa7.png)
 
 ![image](https://user-images.githubusercontent.com/38971729/224191113-2377c3f6-db59-41d0-9408-476d60c18140.png)
 
