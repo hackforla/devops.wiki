@@ -32,7 +32,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
  7. Review the new user and click "Create user"
 
-![image](https://user-images.githubusercontent.com/38971729/224189762-3b76ac9a-f1d7-41f3-8d01-130acbfa551a.png)
+![image](https://user-images.githubusercontent.com/38971729/224609389-6432a933-0a8b-45b6-a42d-5db205f6110c.png)
 
 8. The User will be created. From here, you will have to send the password to the user by clicking the "show" button.
 
