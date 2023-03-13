@@ -10,7 +10,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 2. Once you have arrived, please either type in IAM in the search bar at the top left or click on the IAM under "Recently visited" per below.
 
-![image](https://user-images.githubusercontent.com/38971729/224184526-77024fd7-b240-48a7-81b2-829d69808f0e.png)
+![image](https://user-images.githubusercontent.com/38971729/224608544-71b68607-c46c-44dd-b7b2-ab7be176d1a9.png)
 
 3. Once you have arrived at the IAM home screen, click on "User" under Access Management"
 
