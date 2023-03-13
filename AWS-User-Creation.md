@@ -49,7 +49,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 11. Click on "manage tag" and click on "Add new tag" to add in the users email address and click on save changes.
 
-(**Note**: You will need to get the users email address from Google Share Drive)
+(**Note**: You will need to get the users email address from Google Share Drive as well as their Slack ID and what project the user is currently on.)
 
 ![image](https://user-images.githubusercontent.com/38971729/224610726-da193fdb-af6e-4069-961a-05c12f8a9fa7.png)
 
