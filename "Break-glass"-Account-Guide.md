@@ -18,11 +18,11 @@
 
 3. On the Add an AWS account page choose “Create an AWS account” and fill out the form.
 
-* for the AWS account name write the name you would like to have for the account. For example, BreakGlass.
+* write the name you would like to have for the account for the AWS account name. For example, BreakGlass.
 
-* for the email address input the email of the account owner. _Note:_ this email cannot be associated with another AWS account.
+* input the email of the account owner for the email address. _Note:_ this email cannot be associated with another AWS account.
 
-* for the IAM role name leave the default name - “OrganizationAccountAccessRole”
+* leave the default name for the IAM role name - “OrganizationAccountAccessRole”
 
 <img width="852" alt="image" src="https://user-images.githubusercontent.com/49758536/227333330-11a2956f-dfa5-4c8c-927e-29a71e4bd177.png">
 
