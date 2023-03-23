@@ -1,6 +1,6 @@
 
 ***
-**A “break-glass” account** is the account that should be used in case of an emergency situation or production incident. For instance, when due to certain issues an IAM user doesn't have AWS access. An emergency account should be created as a member account. It is a shared account among those users, who have permission for troubleshooting. 
+**A “break glass” account** is the account that should be used in case of an emergency situation or production incident. For instance, when due to certain issues an IAM user doesn't have AWS access. An emergency account should be created as a member account. It is a shared account among those users, who have permission for troubleshooting. 
 
 **In order to create an emergency account, please proceed to the following steps:**
 
