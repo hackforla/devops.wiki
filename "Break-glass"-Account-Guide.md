@@ -22,7 +22,7 @@
 
 * input the email of the account owner for the email address. _Note:_ this email cannot be associated with another AWS account.
 
-* leave the default name for the IAM role name - “OrganizationAccountAccessRole”
+* leave the default name for the IAM role name - “OrganizationAccountAccessRole”.
 
 <img width="852" alt="image" src="https://user-images.githubusercontent.com/49758536/227333330-11a2956f-dfa5-4c8c-927e-29a71e4bd177.png">
 
