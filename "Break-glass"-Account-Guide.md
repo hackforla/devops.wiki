@@ -18,7 +18,7 @@
 
 3. On the Add an AWS account page choose “Create an AWS account” and fill out the form.
 
-* for the AWS account name write the name you would like to have for the account. For example, EmergencyAccount.
+* for the AWS account name write the name you would like to have for the account. For example, BreakGlass.
 
 * for the email address input the email of the account owner. _Note:_ this email cannot be associated with another AWS account.
 
