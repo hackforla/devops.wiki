@@ -25,7 +25,20 @@ To create a break glass account, please proceed to the steps below:
 
 <img width="852" alt="image" src="https://user-images.githubusercontent.com/49758536/227641688-02dc6063-af48-4d95-a24c-3012b026651d.png">
 
-4. 
+4. Scroll down to see the full list of permissions. Choose “AdministratorAccess” policy to grant full access.
+
+<img width="852" alt="image" src="https://user-images.githubusercontent.com/49758536/227644740-d7eab280-0851-426b-812a-2cf2f93e6a62.png">
+
+5. Click “Next” at the bottom of the page.
+
+<img width="852" alt="image" src="https://user-images.githubusercontent.com/49758536/227644798-99be4e6a-6a81-4a25-bf2b-98385b75e570.png">
+
+6. Add tags if needed and click "Create user".
+<img width="852" alt="image" src="https://user-images.githubusercontent.com/49758536/227645954-cc148258-bcab-4963-9e08-6914001e486f.png">
+
+
+
+
 
 
 
