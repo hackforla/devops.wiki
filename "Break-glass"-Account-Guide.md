@@ -1,4 +1,4 @@
-**A “break glass” account** is a user account that should be used in case of an emergency situation or production incident. This account should be **_highly privileged_** and **_be used only when emergency situations occur_**. The account information has to be stored by the owner of the organization in a safe. 
+**A “break glass” account** is a user account that should be used in case of an emergency situation or production incident. This account should be **_highly privileged_** and **_be used only when emergency situations occur_**. The user account information and key have to be stored by the owner of the user account in a secure location (e.g. safe, credential manager, etc) 
 
 The break glass account should be used only in situations when there is no access to the accounts under normal security controls.
  
