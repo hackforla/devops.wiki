@@ -2,7 +2,7 @@
 
 The break glass account should be used only in situations when there is no access to the accounts under normal security controls.
  
-**_Example:_** for better security practices, all user accounts have MFA configured. However, due to the MFA breakdown, no users are able to log in to their accounts. In this scenario, you are able to use your break glass account to log in to the system because it’s bypassing MFA control.
+**_Example:_** For better security practices, all user accounts have MFA configured. However, due to the MFA breakdown, no users are able to log in to their accounts. In this scenario, you are able to use your break glass account to log in to the system because it’s bypassing MFA control that is used by other user accounts.
 
 Before configuring the break glass account, please consider the following: 
 
