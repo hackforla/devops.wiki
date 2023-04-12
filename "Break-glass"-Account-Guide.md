@@ -6,9 +6,12 @@ The break glass account should be used only in situations when there is no acces
 
 Before configuring the break glass account, please consider the following: 
 
-* It is a user account with full access permissions.
+* It is a user account with **_full access permissions_**.
 * Break glass account has to be excluded from security restrictions that are placed on every other AWS user.
-* Account information has to be stored by the owner of the organization.
+* Break glass account should have **_at least 24 character password_**. 
+* For MFA use **_a hardware-based key_** (e.g. Yubikey).
+* 1Password should be used to store the account credentials. It will be **_available only to 2 key persons_** who will have their own Yubikey.
+* The user account information and key will be stored by the owner of the user account in a secure location (e.g. safe, credential manager, etc).
 * Break glass account should be used only if there is no other way to get into other accounts.
 
 To create a break glass account, please proceed to the steps below: 
