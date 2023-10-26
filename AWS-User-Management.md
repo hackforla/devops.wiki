@@ -4,7 +4,7 @@ https://docs.aws.amazon.com/IAM/latest/UserGuide/id_users_create.html#id_users_c
 
 (**Note**: To add a user, either the team lead or the correct administrative user will need to grant you access to HackForLA's AWS incubator platform).
 
-**To add a user via IAM-**
+## To add a user via IAM ##
 
 1. Please go to: https://hfla-incubator.signin.aws.amazon.com/console and sign in to the console homepage.
 
