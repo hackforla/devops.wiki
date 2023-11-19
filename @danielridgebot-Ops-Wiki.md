@@ -90,3 +90,9 @@ The workflow opens an issue in `hackforla/ops` notifying the Ops team that an up
 ### Documentation
 - <a href="https://docs.github.com/en/actions/using-workflows/about-workflows" target="_blank">GitHub Actions</a>
 - <a href="https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#about-yaml-syntax-for-workflows" target="_blank">Workflow</a>
+- [All the issue opened by DanielRidgeBot](https://github.com/hackforla/ops/issues?q=is%3Aissue+author%3Adanielridgebot)
+
+### What's next
+- figure out why it stopped creating new issues (last opened issue was Oct 6, 2022)
+- [Feature request: upgrade to operation of bot, more instructions in the issues it creates](https://github.com/hackforla/ops/issues/52)
+- Update this wiki
