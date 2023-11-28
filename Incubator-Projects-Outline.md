@@ -1,14 +1,14 @@
--[civictechindex-backend-stage](https://github.com/hackforla/incubator/tree/main/incubator/projects-stage/civictechindex-api/)
--[access-the-datapusher-dev]
--[vrms-backend-dev](https://github.com/hackforla/incubator/tree/main/incubator/projects-dev/vrms-backend)
--[vrms-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/vrms-backend)
--[vrms-client-dev](https://github.com/hackforla/incubator/tree/main/incubator/projects-dev/vrms-client)
--[access-the-data-redis-dev]
--[ballotnav-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/ballotnav-api)
--[civictechjobs-fullstack-stage]
--[homeunitedus-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/home-unite-us-api)
--[access-the-data-solr-dev]
--[vrms-client-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/vrms-client)
--[ballotnav-backend-dev](https://github.com/hackforla/incubator/tree/main/incubator/projects-dev/ballotnav-api)
--[civictechindex-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/civictechindex-api)
--[access-the-data-ckan-dev]
+- [civictechindex-backend-stage](https://github.com/hackforla/incubator/tree/main/incubator/projects-stage/civictechindex-api/)
+- [access-the-datapusher-dev]
+- [vrms-backend-dev](https://github.com/hackforla/incubator/tree/main/incubator/projects-dev/vrms-backend)
+- [vrms-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/vrms-backend)
+- [vrms-client-dev](https://github.com/hackforla/incubator/tree/main/incubator/projects-dev/vrms-client)
+- [access-the-data-redis-dev]
+- [ballotnav-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/ballotnav-api)
+- [civictechjobs-fullstack-stage]
+- [homeunitedus-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/home-unite-us-api)
+- [access-the-data-solr-dev]
+- [vrms-client-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/vrms-client)
+- [ballotnav-backend-dev](https://github.com/hackforla/incubator/tree/main/incubator/projects-dev/ballotnav-api)
+- [civictechindex-backend-prod](https://github.com/hackforla/incubator/tree/main/incubator/projects-prod/civictechindex-api)
+- [access-the-data-ckan-dev]
