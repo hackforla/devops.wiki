@@ -14,3 +14,6 @@ The Ops Community of Practice (CoP) meets every Wednesday at 6:00pm PT except du
 15 February <br>
 22 February <br>
 29 February
+
+## How to participate
+To get onto the calendar invites, send your email with your request to one of the [Ops CoP Leads](https://github.com/hackforla/ops/wiki/Community#ops-community-of-practice-cop-leads) on Slack.
