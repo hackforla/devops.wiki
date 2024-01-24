@@ -11,7 +11,7 @@ GitHub: [@erniep278](https://github.com/erniep278) <br>
 LinkedIn: https://www.linkedin.com/in/ernie-pelayo/ <br>
 
 **Dean Church** <br>
-Slack: [@Dean Church](https://hackforla.slack.com/team/) <br>
+Slack: [@Dean Church](https://hackforla.slack.com/team/UJR0UKBN1) <br>
 GitHub: [@Rankazze](https://github.com/Rankazze)<br>
 
 <br>
