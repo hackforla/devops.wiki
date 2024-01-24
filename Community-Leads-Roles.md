@@ -1,0 +1,35 @@
+## Current Open Roles
+
+[Ops CoP Community Co-Lead]() <br>
+
+<br>
+<br>
+
+### Ops CoP Community Co-Lead
+A community lead is someone who can roll up their sleeves and work with others to create a space that supports and energizes the developers who make sure the Hack for LA projects are a success.
+
+**Shared lead duties**:
+* Keeping [wiki](https://github.com/hackforla/ops/wiki) documentation up-to-date
+* Maintaining the [CoP Project Board](https://github.com/hackforla/ops/projects/4)
+* Welcoming new Ops members on Slack after every onboarding
+* Analyzing and improving programming for the community
+* Creating agendas for the weekly [CoP](https://github.com/hackforla/ops/issues/100) and [CoP Leads]() meetings
+* Participating in monthly planning meetings with the other CoP leads (UX/UI, Ops, Engineering, Data Science)
+* Onboarding/Offboarding other Ops CoP leads
+
+**Skills needed or willing to be learned**:
+* Creating GitHub issues
+* Kanban management
+* Agenda creation
+* Creating and managing Zoom rooms
+* Editing GitHub wikis
+* Team communication
+
+**Time commitments: 2-3 hours a week**
+* 1 50-minute Ops CoP meeting a _week_ - Wednesdays
+* 1 25-minute Ops CoP leads meeting a _week_ - Wednesdays
+* 1 50-minute HfLA CoP leads meeting a _month_ - First Wednesdays (rotating)
+* 1-2 hours of task work a _week_
+
+**Who to communicate your interest to**:
+Reach out to one of our [current leads](https://github.com/hackforla/ops/wiki/Community#ops-community-of-practice-cop-leads) via Slack or post your interest in the #ops Slack channel
