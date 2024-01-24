@@ -13,7 +13,7 @@ LinkedIn: https://www.linkedin.com/in/ernie-pelayo/ <br>
 <br>
 <br>
 
-## Previous Engineering CoP Leads
+## Previous Ops CoP Leads
 
 **Jason Ebueng** <br>
 Slack: [@Jason Ebueng](https://hackforla.slack.com/team/U02CA3CAK7Z) <br>
