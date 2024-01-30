@@ -6,10 +6,10 @@ The Ops Community of Practice (CoP) meets every Wednesday at 6:00pm PT except du
 4 January - PLANNING WEEK, NO MEETING <br>
 10 January - [Agenda](https://github.com/hackforla/ops/issues/100#issuecomment-1906919662) <br>
 17 January - [Agenda](https://github.com/hackforla/ops/issues/100#issuecomment-1906920204) <br>
-24 January - [Agenda](https://github.com/hackforla/ops/issues/100#issuecomment-1906942997)
+24 January - [Agenda](https://github.com/hackforla/ops/issues/100#issuecomment-1906942997) <br>
+31 January - [Agenda](https://github.com/hackforla/ops/issues/100#issuecomment-1915702723)
 
 **2024 February** <br>
-1 February <br>
 7 February - PLANNING WEEK, NO MEETING <br>
 15 February <br>
 22 February <br>
