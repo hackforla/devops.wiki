@@ -10,6 +10,14 @@ Slack: [@Ernie Pelayo](https://hackforla.slack.com/team/D04T5B49B4L) <br>
 GitHub: [@erniep278](https://github.com/erniep278) <br>
 LinkedIn: https://www.linkedin.com/in/ernie-pelayo/ <br>
 
+**Nayan Bhatt** <br>
+Slack: []() <br>
+GitHub: []() <br>
+
+**Zoey Zhang** <br>
+Slack: []() <br>
+GitHub: []() <br>
+
 **Dean Church** <br>
 Slack: [@Dean Church](https://hackforla.slack.com/team/UJR0UKBN1) <br>
 GitHub: [@Rankazze](https://github.com/Rankazze)<br>
