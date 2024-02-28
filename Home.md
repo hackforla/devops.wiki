@@ -4,6 +4,7 @@ We are in the process of doing knowledge transfer and building out this wiki to 
 
 ### Joining the Ops team
 - Check to see [Do you have write access to your community of practice repository?](https://github.com/hackforla/getting-started/issues/9)
+- [Permission levels for Team Members](https://github.com/hackforla/ops/wiki/Permission-levels-for-Team-Members)
 
 ### We use the following tools
 - [GitHub project board: Project Management](https://github.com/hackforla/ops/projects/4)
