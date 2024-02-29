@@ -6,7 +6,13 @@ Fundamentals and Concepts
   - Setup personal AWS (we need to find a tutorial for that, currently being worked on here in this issue: [Research AWS setup tutorials](https://github.com/hackforla/ops/issues/111)
   - Do [HashiCorp Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials/aws-get-started?ajs_aid=7fca1289-6e29-4e26-8e02-a4e898dad031&product_intent=terraform)
 - Get Access and Submit your first PRs
-  - Create a PR to Create user account
+  - Create a PR to Create user account in the https://github.com/hackforla/devops-security repo
+    - open an issue to [Request AWS IAM user or service account](https://github.com/hackforla/devops-security/issues/new?assignees=&labels=enhancement&projects=&template=request-aws-iam-resources.yml)
+    - fork the repo
+    - create a new branch
+    - edit the aws-users.tf file
+      - copy a module block
+      - update it with your user info and group
   - Add your user to the read-only-group to get read access to infrastructure organization (see resources)
 
 ### L2: Get assigned to project as their DevOps person
