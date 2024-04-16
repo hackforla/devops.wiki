@@ -34,6 +34,7 @@ In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.
   - compares the 2 version numbers:
     - if there is a change, the workflow opens an issue in `hackforla/ops` notifying the Ops team that an update is required. 
     - writes the new version number to `github-pages-gem.txt` and commits the change.***
+  - added keepalive-workflow to keep workflow active if repository is inactive for more than 60 days
 
 - `check-ruby-version.yml`
   - _workflow is triggered to run upon the completion of `check-gh-pages-version` workflow_
