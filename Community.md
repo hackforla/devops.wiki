@@ -37,4 +37,4 @@ LinkedIn: https://www.linkedin.com/in/jasonebueng/ <br>
 
 ## Projects
 
-Looking for volunteer opportunities? Check out our [Open Roles board](https://github.com/hackforla/ops/projects/1)
+Looking for volunteer opportunities? Check out our [Open Roles board](https://github.com/orgs/hackforla/projects/67/views/7)
