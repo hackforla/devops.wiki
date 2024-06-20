@@ -12,7 +12,7 @@ To get onto the calendar invites, send your email with your request to one of th
 ### We use the following tools
 - [GitHub project board: Project Management](https://github.com/hackforla/ops/projects/4)
 - [GitHub project board: Templates and Guides](https://github.com/hackforla/ops/projects/2)
-- [GitHub project board: Open Roles](https://github.com/hackforla/ops/projects/1)
+- [GitHub project board: Open Roles](https://github.com/orgs/hackforla/projects/67/views/7)
 - Weekly Community of Practice meetings 
 - Slack channel [#ops](https://hackforla.slack.com/archives/CV7QGL66B)
 - [Ops CoP Roster](https://docs.google.com/spreadsheets/d/1byACr3srIaXtOZkxZb_ITlpqzlyYDns7gQSkmcaHo9s/)
