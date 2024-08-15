@@ -7,12 +7,12 @@ LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
 
 **Alex English** <br>
 Slack: [@Alex English](https://hackforla.slack.com/team/U078B1S0XDM) <br>
-GitHub: [@ale210](https://github.com/orgs/hackforla/people/ale210) <br>
+GitHub: [@ale210](https://github.com/ale210) <br>
 LinkedIn: https://www.linkedin.com/in/alex-english-340ba17/ <br>
 
 **Ryan Sakuma** <br>
 Slack: [@Ryan Sakuma](https://hackforla.slack.com/team/U078U294XB6) <br>
-GitHub: [@RSkuma](https://github.com/orgs/hackforla/people/RSkuma) <br>
+GitHub: [@RSkuma](https://github.com/RSkuma) <br>
 LinkedIn: https://www.linkedin.com/in/ryan-sakuma-b8bb26181/ 
 
 **Dean Church** <br>
