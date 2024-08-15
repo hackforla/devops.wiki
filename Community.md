@@ -5,18 +5,15 @@ Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
 GitHub: [@chelseybeck](https://github.com/chelseybeck) <br>
 LinkedIn: https://www.linkedin.com/in/chelsey-beck/ <br>
 
-**Ernie Pelayo** <br>
-Slack: [@Ernie Pelayo](https://hackforla.slack.com/team/D04T5B49B4L) <br>
-GitHub: [@erniep278](https://github.com/erniep278) <br>
-LinkedIn: https://www.linkedin.com/in/ernie-pelayo/ <br>
+**Alex English** <br>
+Slack: [@Alex English](https://hackforla.slack.com/team/U078B1S0XDM) <br>
+GitHub: [@ale210](https://github.com/orgs/hackforla/people/ale210) <br>
+LinkedIn: https://www.linkedin.com/in/alex-english-340ba17/ <br>
 
-**Nayan Bhatt** <br>
-Slack: [@Freaky Wrld](https://hackforla.slack.com/team/U05TZLLJAUV) <br>
-GitHub: [freaky4wrld](https://github.com/freaky4wrld) <br>
-
-**Zoey Zhang** <br>
-Slack: [@Zoey Zhang](https://hackforla.slack.com/team/U06DT2CA92T) <br>
-GitHub: [@abbyz123](https://github.com/abbyz123) <br>
+**Ryan Sakuma** <br>
+Slack: [@Ryan Sakuma](https://hackforla.slack.com/team/U078U294XB6) <br>
+GitHub: [@RSkuma](https://github.com/orgs/hackforla/people/RSkuma) <br>
+LinkedIn: https://www.linkedin.com/in/ryan-sakuma-b8bb26181/ 
 
 **Dean Church** <br>
 Slack: [@Dean Church](https://hackforla.slack.com/team/UJR0UKBN1) <br>
