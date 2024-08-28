@@ -30,3 +30,6 @@ To get onto the calendar invites, send your email with your request to one of th
 ### Related Repos & Wikis
 - [People Depot](https://github.com/hackforla/peopledepot/wiki)
 - [Incubator](https://github.com/hackforla/incubator/wiki)
+
+# Decision Records
+- [Decision Records](https://github.com/hackforla/ops/wiki/Decision-Records)
