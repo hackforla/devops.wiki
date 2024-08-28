@@ -7,7 +7,6 @@ DevOps Wiki Page to keep track of important researches, decisions made.
 
 
 
-List all the decision records below
 
 
-### All the decision records
+### Link to all the decision records
