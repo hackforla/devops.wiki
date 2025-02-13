@@ -10,6 +10,11 @@ Slack: [@Alex English](https://hackforla.slack.com/team/U078B1S0XDM) <br>
 GitHub: [@ale210](https://github.com/ale210) <br>
 LinkedIn: https://www.linkedin.com/in/alex-english-340ba17/ <br>
 
+**Brittany Sims** <br>
+Slack: [@Brittany Sims](https://hackforla.slack.com/team/U06E9RFGE5A) <br>
+GitHub: [@brittanyms](https://github.com/brittanyms) <br>
+LinkedIn: https://www.linkedin.com/in/brittanymsims/
+
 **Ryan Sakuma** <br>
 Slack: [@Ryan Sakuma](https://hackforla.slack.com/team/U078U294XB6) <br>
 GitHub: [@RSkuma](https://github.com/RSkuma) <br>
