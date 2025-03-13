@@ -8,6 +8,7 @@ DevOps Wiki Page to keep track of important researches, decisions made.
 
 ### Link to all the decision records
 - ✅ [DR: Password Requirements policy](https://github.com/hackforla/devops-security/issues/62)
+- ✅ [DR: Use it or lose it policy - IAM User Accounts](https://github.com/hackforla/devops-security/issues/65)
 
 
 ### Link to all the decision record issues outstanding
