@@ -10,7 +10,7 @@ A community lead is someone who can roll up their sleeves and work with others t
 
 **Shared lead duties**:
 * Keeping [wiki](https://github.com/hackforla/ops/wiki) documentation up-to-date
-* Maintaining the [CoP Project Board](https://github.com/hackforla/ops/projects/4)
+* Maintaining the [CoP Project Board](https://github.com/orgs/hackforla/projects/73)
 * Welcoming new Ops members on Slack after every onboarding
 * Analyzing and improving programming for the community
 * Creating agendas for the weekly [CoP](https://github.com/hackforla/ops/issues/100) and [CoP Leads]() meetings
