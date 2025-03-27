@@ -16,7 +16,7 @@ To get onto the calendar invites, send your email with your request to one of th
   - [Open Roles](https://github.com/orgs/hackforla/projects/67/views/1)
 - Weekly Community of Practice meetings 
 - Slack channel [#ops](https://hackforla.slack.com/archives/CV7QGL66B)
-- [Ops CoP Roster](https://docs.google.com/spreadsheets/d/1byACr3srIaXtOZkxZb_ITlpqzlyYDns7gQSkmcaHo9s/)
+- [Ops CoP Roster](https://docs.google.com/spreadsheets/d/1j6l2cdyAEZ73NCXw0CwwMnh8tZda-oE7tu8usBwv4Bs?gid=2032152864)
 - 1Password
 
 #### Dedicated Hosting
