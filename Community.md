@@ -1,4 +1,4 @@
-## Ops Community of Practice (CoP) Leads
+## DevOps Community of Practice (CoP) Leads
 
 **Chelsey Beck** <br>
 Slack: [@Chelsey Beck](https://hackforla.slack.com/team/U01J93AQKSS) <br>
@@ -27,7 +27,7 @@ GitHub: [@Rankazze](https://github.com/Rankazze)<br>
 <br>
 <br>
 
-## Previous Ops CoP Leads
+## Previous DevOps CoP Leads
 
 **Jason Ebueng** <br>
 Slack: [@Jason Ebueng](https://hackforla.slack.com/team/U02CA3CAK7Z) <br>
