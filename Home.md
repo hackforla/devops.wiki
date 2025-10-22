@@ -1,11 +1,11 @@
-Welcome to the ops wiki!
+Welcome to the DevOps wiki!
 
-The Ops Community of Practice (CoP) meets every Wednesday at 6:00pm PT except during planning weeks, which happen the first (full) week of each month. 
+The DevOps Community of Practice (CoP) meets every Wednesday at 6:00pm PT except during planning weeks, which happen the first (full) week of each month. 
 
 ### How to participate
 To get onto the calendar invites, send your email with your request to one of the [Ops CoP Leads](https://github.com/hackforla/ops/wiki/Community#ops-community-of-practice-cop-leads) on Slack.
 
-### Joining the Ops team
+### Joining the DevOps team
 - Check to see [Do you have write access to your community of practice repository?](https://github.com/hackforla/getting-started/issues/9)
 - [Permission levels for Team Members](https://github.com/hackforla/ops/wiki/Permission-levels-for-Team-Members)
 
@@ -16,7 +16,7 @@ To get onto the calendar invites, send your email with your request to one of th
   - [Open Roles](https://github.com/orgs/hackforla/projects/67/views/1)
 - Weekly Community of Practice meetings 
 - Slack channel [#ops](https://hackforla.slack.com/archives/CV7QGL66B)
-- [Ops CoP Roster](https://docs.google.com/spreadsheets/d/1j6l2cdyAEZ73NCXw0CwwMnh8tZda-oE7tu8usBwv4Bs?gid=2032152864)
+- [DevOps CoP Roster](https://docs.google.com/spreadsheets/d/1j6l2cdyAEZ73NCXw0CwwMnh8tZda-oE7tu8usBwv4Bs?gid=2032152864)
 - 1Password
 
 #### Dedicated Hosting
