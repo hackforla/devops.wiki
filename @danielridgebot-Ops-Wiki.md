@@ -32,7 +32,7 @@ In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.
   - reads the official GitHub Pages' current version** of `github-pages` gem
   - reads the version number currently being used by `ghpages-docker`, stored in `release versions/github-pages-gem.txt`
   - compares the 2 version numbers:
-    - if there is a change, the workflow opens an issue in `hackforla/ops` notifying the Ops team that an update is required. 
+    - if there is a change, the workflow opens an issue in `hackforla/ops` notifying the DevOps team that an update is required. 
     - writes the new version number to `github-pages-gem.txt` and commits the change.***
   - added `keepalive-workflow` to keep workflow active if repository is inactive for more than 60 days
 
@@ -40,7 +40,7 @@ In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.
   - _workflow is triggered to run upon the completion of `check-gh-pages-version` workflow_
   - reads the official GitHub Pages' current version** of `Ruby`
   - reads the version number currently being used by `ghpages-docker`, stored in `release versions/ruby.txt`
-    - if there is a change, the workflow opens an issue in `hackforla/ops` notifying the Ops team that an update is required. 
+    - if there is a change, the workflow opens an issue in `hackforla/ops` notifying the DevOps team that an update is required. 
     - writes the new version number to `ruby.txt` and commits the change.***
 
 **GitHub's dependency list with release versions: [https://pages.github.com/versions.json](https://pages.github.com/versions.json)
@@ -84,7 +84,7 @@ Docker
 No input is required, although the issues created by Daniel (Output) is currently expected to be closed manually by a human. Follow the steps here, [How do you update ghpages-docker](https://github.com/hackforla/ghpages-docker/wiki#how-do-you-update-ghpages-docker), for more details on to resolve issues opened by Daniel. 
 
 ### Output
-The workflow opens an issue in `hackforla/ops` notifying the Ops team that an update of either `github-pages-gem` or `Ruby` is required.
+The workflow opens an issue in `hackforla/ops` notifying the DevOps team that an update of either `github-pages-gem` or `Ruby` is required.
 
 ## API
 
