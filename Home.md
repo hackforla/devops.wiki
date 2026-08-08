@@ -3,10 +3,9 @@ Welcome to the DevOps wiki!
 The DevOps Community of Practice (CoP) meets every Wednesday at 6:00pm PT except during planning weeks, which happen the first (full) week of each month. 
 
 ### How to participate
-To get onto the calendar invites, send your email with your request to one of the [Ops CoP Leads](https://github.com/hackforla/devops/wiki/Community#ops-community-of-practice-cop-leads) on Slack.
+To get onto the calendar invites, send your email with your request to one of the [DevOps CoP Leads](https://github.com/hackforla/devops/wiki/Community#devops-community-of-practice-cop-leads) on Slack.
 
 ### Joining the DevOps team
-- Check to see [Do you have write access to your community of practice repository?](https://github.com/hackforla/getting-started/issues/9)
 - [Permission levels for Team Members](https://github.com/hackforla/devops/wiki/Permission-Levels-for-Team-Members)
 
 ### We use the following tools
@@ -25,7 +24,7 @@ To get onto the calendar invites, send your email with your request to one of th
 - [Assets to be reviewed](https://github.com/hackforla/devops/wiki/Assets-to-be-Reviewed)
 
 ### Related Repos & Wikis
-- [People Depot](https://github.com/hackforla/peopledepot/wiki)
+- [DevOps-Security](https://github.com/hackforla/devops-security/wiki)
 - [Incubator](https://github.com/hackforla/incubator/wiki)
 
 # Decision Records
