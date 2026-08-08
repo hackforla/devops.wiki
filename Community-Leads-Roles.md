@@ -13,7 +13,7 @@ A community lead is someone who can roll up their sleeves and work with others t
 * Maintaining the [CoP Project Board](https://github.com/orgs/hackforla/projects/73)
 * Welcoming new DevOps members on Slack after every onboarding
 * Analyzing and improving programming for the community
-* Creating agendas for the weekly [CoP](https://github.com/hackforla/devops/issues/100) and [CoP Leads]() meetings
+* Creating agendas for the weekly [CoP](https://github.com/hackforla/devops/issues/161) and [CoP Leads](https://github.com/hackforla/devops/issues/162) meetings
 * Participating in monthly planning meetings with the other CoP leads (UX/UI, Ops, Engineering, Data Science)
 * Onboarding/Offboarding other DevOps CoP leads
 
