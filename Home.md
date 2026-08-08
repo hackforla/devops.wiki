@@ -29,7 +29,7 @@ To get onto the calendar invites, send your email with your request to one of th
 - [Repository License Review](https://docs.google.com/spreadsheets/d/12z1oCsgqr3byQgQgzgIEOMruNRCgj7KCl3h9q7gQwMA/edit?usp=sharing) 
 
 ### Related Repos & Wikis
-- [People Depot](https://github.com/hackforla/peopledepot/wiki)
+- [DevOps-Security](https://github.com/hackforla/devops-security/wiki)
 - [Incubator](https://github.com/hackforla/incubator/wiki)
 
 # Decision Records
