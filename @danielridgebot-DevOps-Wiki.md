@@ -4,7 +4,7 @@
 
 _Meet Daniel_. 
 
-**Daniel Ridge** ([@danielridgebot](https://github.com/danielridgebot)) is a bot, and its repo [**check-ghpages-versions**](https://github.com/danielridgebot/check-ghpages-versions)' current function for [hackforla/ops](https://github.com/hackforla/ops) is to automatically check the dependencies for the Docker image created from [__ghpages-docker__](https://github.com/hackforla/ghpages-docker) and used by Hack for LA. (For more details, see __ghpages-docker__'s [README](https://github.com/hackforla/ghpages-docker#readme) & [wiki](https://github.com/hackforla/ghpages-docker/wiki)).
+**Daniel Ridge** ([@danielridgebot](https://github.com/danielridgebot)) is a bot, and its repo [**check-ghpages-versions**](https://github.com/danielridgebot/check-ghpages-versions)' current function for [hackforla/devops](https://github.com/hackforla/devops) is to automatically check the dependencies for the Docker image created from [__ghpages-docker__](https://github.com/hackforla/ghpages-docker) and used by Hack for LA. (For more details, see __ghpages-docker__'s [README](https://github.com/hackforla/ghpages-docker#readme) & [wiki](https://github.com/hackforla/ghpages-docker/wiki)).
 
 ### Problem Being Solved
 
@@ -12,7 +12,7 @@ _Meet Daniel_.
 
 @danielridgebot's workflows in repo `check-ghpages-versions` periodically 
 - check those dependencies and, 
-- when GitHub Pages upgrades to a new version, open an issue in the [hackforla/ops](https://github.com/hackforla/ops) repo.
+- when GitHub Pages upgrades to a new version, open an issue in the [hackforla/devops](https://github.com/hackforla/devops) repo.
 
 > Specifically, there are two dependencies that need to be checked: **Ruby** and the `github-pages` **Ruby gem***. There is one workflow for each, entitled check-ghpages-version.yml and check-ruby-version.yml, respectively. The code for both is nearly identical...
 
@@ -32,7 +32,7 @@ In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.
   - reads the official GitHub Pages' current version** of `github-pages` gem
   - reads the version number currently being used by `ghpages-docker`, stored in `release versions/github-pages-gem.txt`
   - compares the 2 version numbers:
-    - if there is a change, the workflow opens an issue in `hackforla/ops` notifying the DevOps team that an update is required. 
+    - if there is a change, the workflow opens an issue in `hackforla/devops` notifying the DevOps team that an update is required. 
     - writes the new version number to `github-pages-gem.txt` and commits the change.***
   - added `keepalive-workflow` to keep workflow active if repository is inactive for more than 60 days
 
@@ -40,7 +40,7 @@ In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.
   - _workflow is triggered to run upon the completion of `check-gh-pages-version` workflow_
   - reads the official GitHub Pages' current version** of `Ruby`
   - reads the version number currently being used by `ghpages-docker`, stored in `release versions/ruby.txt`
-    - if there is a change, the workflow opens an issue in `hackforla/ops` notifying the DevOps team that an update is required. 
+    - if there is a change, the workflow opens an issue in `hackforla/devops` notifying the DevOps team that an update is required. 
     - writes the new version number to `ruby.txt` and commits the change.***
 
 **GitHub's dependency list with release versions: [https://pages.github.com/versions.json](https://pages.github.com/versions.json)
@@ -51,7 +51,7 @@ In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.
 - the <a href="https://github.com/hackforla/website" target="_blank">Websites</a> team that uses the <a href="https://github.com/hackforla/ghpages-docker" target="_blank">`ghpages-docker`</a>.
 
 ### Contributing
-If you are interested in contributing, please reach out to <a href="https://github.com/ericvennemeyer" target="_blank">@ericvennemeyer</a> and/or @hackforla's <a href="https://github.com/hackforla/ops" target="_blank">Ops</a> or <a href="https://github.com/hackforla/website" target="_blank">Website</a> project manager. Thank you for being interested in improving the package!
+If you are interested in contributing, please reach out to <a href="https://github.com/ericvennemeyer" target="_blank">@ericvennemeyer</a> and/or @hackforla's <a href="https://github.com/hackforla/devops" target="_blank">Ops</a> or <a href="https://github.com/hackforla/website" target="_blank">Website</a> project manager. Thank you for being interested in improving the package!
 
 ## Technical Details
 
@@ -78,22 +78,22 @@ YAML
 Docker
 
 ### Automation triggers
-[See above](https://github.com/hackforla/ops/wiki/@danielridgebot-Ops-Wiki#solution-simplified-explanation)
+[See above](https://github.com/hackforla/devops/wiki/@danielridgebot-DevOps-Wiki#solution-simplified-explanation)
 
 ### Input required
 No input is required, although the issues created by Daniel (Output) is currently expected to be closed manually by a human. Follow the steps here, [How do you update ghpages-docker](https://github.com/hackforla/ghpages-docker/wiki#how-do-you-update-ghpages-docker), for more details on to resolve issues opened by Daniel. 
 
 ### Output
-The workflow opens an issue in `hackforla/ops` notifying the DevOps team that an update of either `github-pages-gem` or `Ruby` is required.
+The workflow opens an issue in `hackforla/devops` notifying the DevOps team that an update of either `github-pages-gem` or `Ruby` is required.
 
 ## API
 
 ### Documentation
 - <a href="https://docs.github.com/en/actions/using-workflows/about-workflows" target="_blank">GitHub Actions</a>
 - <a href="https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#about-yaml-syntax-for-workflows" target="_blank">Workflow</a>
-- [All the issue opened by DanielRidgeBot](https://github.com/hackforla/ops/issues?q=is%3Aissue+author%3Adanielridgebot)
+- [All the issue opened by DanielRidgeBot](https://github.com/hackforla/devops/issues?q=is%3Aissue+author%3Adanielridgebot)
 
 ### What's next
 - figure out why it stopped creating new issues (last opened issue was Oct 6, 2022)
-- [Feature request: upgrade to operation of bot, more instructions in the issues it creates](https://github.com/hackforla/ops/issues/52)
+- [Feature request: upgrade to operation of bot, more instructions in the issues it creates](https://github.com/hackforla/devops/issues/52)
 - Update this wiki

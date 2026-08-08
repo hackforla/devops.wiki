@@ -3,7 +3,7 @@
 
 Fundamentals and Concepts
 - Learn Terraform
-  - Setup personal AWS (we need to find a tutorial for that, currently being worked on here in this issue: [Research AWS setup tutorials](https://github.com/hackforla/ops/issues/111)
+  - Setup personal AWS (we need to find a tutorial for that, currently being worked on here in this issue: [Research AWS setup tutorials](https://github.com/hackforla/devops/issues/111)
   - Do [HashiCorp Terraform Tutorials](https://developer.hashicorp.com/terraform/tutorials/aws-get-started?ajs_aid=7fca1289-6e29-4e26-8e02-a4e898dad031&product_intent=terraform)
 - Get Access and Submit your first PRs
   - Create a PR to Create user account in the https://github.com/hackforla/devops-security repo
