@@ -15,16 +15,9 @@
 * Team roster link
   * [Team Roster](https://docs.google.com/spreadsheets/d/1j6l2cdyAEZ73NCXw0CwwMnh8tZda-oE7tu8usBwv4Bs/edit?gid=2032152864#gid=2032152864)
 * Name of project's 1password vault(s)
-  * 
-* Project's HfLA email address(s)
-  * 
-* Project's Google Drive link - old
-  * 
+  * CoP - DevOps
+
 * Project's Google Drive link - new
-  * [Incubator Drive](https://drive.google.com/drive/folders/1YVrxG5XlAijbspk5oM0-FhZIVjKQMmjK?usp=drive_link)
+  * [Incubator Drive](https://drive.google.com/drive/folders/0AAX-8be-yD5JUk9PVA)
 * Project's GitHub team URL (you likely won't know this, and we will help you find it)
   *  
-* Link to project Figma
-  * 
-* Link to project Miro
-  * 
