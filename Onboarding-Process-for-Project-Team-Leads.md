@@ -13,7 +13,7 @@
 * Times/days of all your team's meetings
   * We meet at the DevOps Community of Practice meeting, every Wednesday at 6:00pm PST
 * Team roster link
-  * [Team Roster](https://docs.google.com/spreadsheets/d/1kMuw8UWj3C4IebTwAmW3GluK2E1WcmUhsvyug0-kU_Y/edit?usp=drive_link)
+  * [Team Roster](https://docs.google.com/spreadsheets/d/1j6l2cdyAEZ73NCXw0CwwMnh8tZda-oE7tu8usBwv4Bs/edit?gid=2032152864#gid=2032152864)
 * Name of project's 1password vault(s)
   * 
 * Project's HfLA email address(s)
