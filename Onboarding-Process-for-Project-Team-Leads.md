@@ -18,6 +18,6 @@
   * CoP - DevOps
 
 * Project's Google Drive link - new
-  * [Incubator Drive](https://drive.google.com/drive/folders/0AAX-8be-yD5JUk9PVA)
+  * [DevOps CoP Drive](https://drive.google.com/drive/folders/0AAX-8be-yD5JUk9PVA)
 * Project's GitHub team URL (you likely won't know this, and we will help you find it)
   *  
