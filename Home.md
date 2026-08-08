@@ -6,7 +6,6 @@ The DevOps Community of Practice (CoP) meets every Wednesday at 6:00pm PT except
 To get onto the calendar invites, send your email with your request to one of the [DevOps CoP Leads](https://github.com/hackforla/devops/wiki/Community#devops-community-of-practice-cop-leads) on Slack.
 
 ### Joining the DevOps team
-- Check to see [Do you have write access to your community of practice repository?](https://github.com/hackforla/getting-started/issues/9)
 - [Permission levels for Team Members](https://github.com/hackforla/devops/wiki/Permission-Levels-for-Team-Members)
 
 ### We use the following tools
