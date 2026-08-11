@@ -1,10 +1,10 @@
-In one sentence: **all billing alerting lives in the organization account `504695638931`, as AWS Budgets, and notifies `hackforla@hackforla.org`.**
+In one sentence: **all billing alerting lives in the organization account `-8931`, as AWS Budgets, and notifies `hackforla@hackforla.org`.**
 
 ## Where billing alerting lives, and why
 
-**All billing alerts and budgets belong in the organization (payer) account `504695638931`. Never create them in a member account.**
+**All billing alerts and budgets belong in the organization (payer) account `-8931`. Never create them in a member account.**
 
-The reason is not just tidiness. Hack for LA uses AWS **consolidated billing**, and under consolidated billing the `AWS/Billing` `EstimatedCharges` metric is published *only* in the payer account — where it already covers every member account. A CloudWatch billing alarm created in a member account has no metric to read. It does not fail loudly; it sits at `INSUFFICIENT_DATA` forever, looking configured while alerting on nothing.
+Hack for LA uses AWS **consolidated billing**, and under consolidated billing the `AWS/Billing` `EstimatedCharges` metric is published *only* in the payer account — where it already covers every member account. A CloudWatch billing alarm created in a member account has no metric to read. It does not fail loudly; it sits at `INSUFFICIENT_DATA` forever, looking configured while alerting on nothing.
 
 **AWS Budgets are the exception, and that is exactly why the rule needs stating.** Unlike billing alarms, Budgets *do* work inside a member account. So it is entirely possible to create one there, have it appear to work, and end up with billing alerting nobody else can see. That is not hypothetical — the incubator account had precisely that, notifying one individual's personal email address, and it was removed as part of consolidating this configuration.
 
@@ -14,23 +14,23 @@ Per-account visibility comes from a **`LinkedAccount` cost filter on a budget in
 
 | Account | Name | Role |
 |---|---|---|
-| `504695638931` | hackforla | **Management / payer** — all billing alerting lives here |
-| `035866691871` | incubator | Member — the shared infrastructure most projects deploy onto |
-| `470363915259` | foodoasis | Member |
+| `-8931` | hackforla | **Management / payer** — all billing alerting lives here |
+| `-1871` | incubator | Member — the shared infrastructure most projects deploy onto |
+| `-5259` | foodoasis | Member |
 
-Organization `o-x3897m6l40`, FeatureSet `ALL` (consolidated billing).
+FeatureSet `ALL` (consolidated billing).
 
 **Billing metrics and alerting are always in `us-east-1`**, regardless of what region an account normally works in. The incubator infrastructure runs in `us-west-2`, but its billing data is not there. Looking in the wrong region is the most common reason someone concludes that no alerting exists.
 
 ## What is currently configured
 
-Three AWS Budgets, all in account `504695638931`, all monthly, all publishing to the same SNS topic.
+Three AWS Budgets, all in account `-8931`, all monthly, all publishing to the same SNS topic.
 
 | Budget | Limit / month | Scope |
 |---|---:|---|
 | `HfLA Consolidated Monthly Cost` | $520 | Everything — no cost filter |
-| `Incubator Monthly Cost` | $350 | `LinkedAccount` = `035866691871` |
-| `FoodOasis Monthly Cost` | $50 | `LinkedAccount` = `470363915259` |
+| `Incubator Monthly Cost` | $350 | `LinkedAccount` = `-1871` |
+| `FoodOasis Monthly Cost` | $50 | `LinkedAccount` = `-5259` |
 
 Each has the same three notifications:
 
@@ -39,8 +39,6 @@ Each has the same three notifications:
 - **Forecast > 100%** — AWS projects the month will end over budget
 
 There are **no CloudWatch billing alarms**, and no Cost Anomaly Detection monitors.
-
-> **Pending, as of 2026-08-10:** one CloudWatch alarm, `Monthly Billing Alarm` (`EstimatedCharges >= $210`), has not yet been deleted and is still active. It trips every month by design and then stays in `ALARM` for weeks. If you receive an alert naming it, that is this known leftover, not a new problem. Its removal is tracked on [devops#175](https://github.com/hackforla/devops/issues/175).
 
 ### Why these numbers
 
