@@ -1,6 +1,4 @@
-How Hack for LA finds out that its AWS spend has moved. This page is the record of that configuration, because none of it exists in Terraform — the organization account is configured by hand, so if it is not written down here it is not written down anywhere.
-
-If you only need one sentence: **all billing alerting lives in the organization account `504695638931`, as AWS Budgets, and notifies `hackforla@hackforla.org`.**
+In one sentence: **all billing alerting lives in the organization account `504695638931`, as AWS Budgets, and notifies `hackforla@hackforla.org`.**
 
 ## Where billing alerting lives, and why
 
