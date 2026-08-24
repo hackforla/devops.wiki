@@ -4,7 +4,7 @@
 
 _Meet Daniel_. 
 
-**Daniel Ridge** ([@danielridgebot](https://github.com/danielridgebot)) is a bot, and its repo [**check-ghpages-versions**](https://github.com/danielridgebot/check-ghpages-versions)' current function for [hackforla/devops](https://github.com/hackforla/devops) is to automatically check the dependencies for the Docker image created from [__ghpages-docker__](https://github.com/hackforla/ghpages-docker) and used by Hack for LA. (For more details, see __ghpages-docker__'s [README](https://github.com/hackforla/ghpages-docker#readme) & [wiki](https://github.com/hackforla/ghpages-docker/wiki)).
+**Daniel Ridge** ([@danielridgebot](https://github.com/danielridgebot)) is a bot, and its repo [**check-ghpages-versions**](https://github.com/hackforla/check-ghpages-versions)' current function for [hackforla/devops](https://github.com/hackforla/devops) is to automatically check the dependencies for the Docker image created from [__ghpages-docker__](https://github.com/hackforla/ghpages-docker) and used by Hack for LA. (For more details, see __ghpages-docker__'s [README](https://github.com/hackforla/ghpages-docker#readme) & [wiki](https://github.com/hackforla/ghpages-docker/wiki)).
 
 ### Problem Being Solved
 
@@ -26,7 +26,7 @@ Having a bot @danielridgebot
 
 ### Solution (simplified explanation):
 
-In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.com/danielridgebot/check-ghpages-versions/tree/main/.github/workflows" target="_blank">repo subdirectory link</a>,
+In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.com/hackforla/check-ghpages-versions/tree/main/.github/workflows" target="_blank">repo subdirectory link</a>,
 - `check-gh-pages-version.yml`
   - _workflow runs every day at 1200 UTC_ 
   - reads the official GitHub Pages' current version** of `github-pages` gem
@@ -34,14 +34,18 @@ In Daniel's `check-ghpages-versions/.github/workflows/` <a href="https://github.
   - compares the 2 version numbers:
     - if there is a change, the workflow opens an issue in `hackforla/devops` notifying the DevOps team that an update is required. 
     - writes the new version number to `github-pages-gem.txt` and commits the change.***
-  - added `keepalive-workflow` to keep workflow active if repository is inactive for more than 60 days
 
 - `check-ruby-version.yml`
-  - _workflow is triggered to run upon the completion of `check-gh-pages-version` workflow_
+  - _workflow runs every day at 1215 UTC, on its own schedule and independently of `check-gh-pages-version`_
   - reads the official GitHub Pages' current version** of `Ruby`
   - reads the version number currently being used by `ghpages-docker`, stored in `release versions/ruby.txt`
     - if there is a change, the workflow opens an issue in `hackforla/devops` notifying the DevOps team that an update is required. 
     - writes the new version number to `ruby.txt` and commits the change.***
+
+- `keepalive.yml`
+  - _workflow runs every Monday at 0330 UTC_
+  - makes an empty commit if the repo has had no commits for more than 50 days
+  - exists because GitHub automatically disables scheduled workflows after 60 days with no repository activity. That is what silently stopped both checks above between 2026-01-07 and 2026-08-24.
 
 **GitHub's dependency list with release versions: [https://pages.github.com/versions.json](https://pages.github.com/versions.json)
 
@@ -65,7 +69,7 @@ If you are interested in contributing, please reach out to <a href="https://gith
 
 ### Resources/Instructions
 - <a href="https://github.com/danielridgebot" target="_blank">@danielridgebot</a>
-- <a href="https://github.com/danielridgebot/check-ghpages-versions" target="_blank">`check-ghpages-versions`</a>
+- <a href="https://github.com/hackforla/check-ghpages-versions" target="_blank">`check-ghpages-versions`</a>
 - <a href="https://github.com/hackforla/ghpages-docker" target="_blank">`ghpages-docker`</a>
 - <a href="https://github.com/hackforla/ghpages-docker#readme" target="_blank">`ghpages-docker`'s README</a>
 - <a href="https://github.com/hackforla/ghpages-docker/wiki" target="_blank">`ghpages-docker`'s Wiki</a>
@@ -94,6 +98,6 @@ The workflow opens an issue in `hackforla/devops` notifying the DevOps team that
 - [All the issue opened by DanielRidgeBot](https://github.com/hackforla/devops/issues?q=is%3Aissue+author%3Adanielridgebot)
 
 ### What's next
-- figure out why it stopped creating new issues (last opened issue was Oct 6, 2022)
+- consider moving the workflows off `secrets.DR_PAT`, a personal access token that has to be rotated before it expires, and onto the org's GitHub App credentials
 - [Feature request: upgrade to operation of bot, more instructions in the issues it creates](https://github.com/hackforla/devops/issues/52)
 - Update this wiki
