@@ -22,6 +22,7 @@ To get onto the calendar invites, send your email with your request to one of th
 
 ### AWS
 - [Billing alerting](https://github.com/hackforla/devops/wiki/AWS-Billing-Alerting) - where billing alerts live and why, current budgets and thresholds, who receives them, and what to do when one fires
+- [Break-glass account guide](https://github.com/hackforla/devops/wiki/Break-glass-Account-Guide) - what a break-glass account is, when it should be used, and how to create one
 
 ## Assets to be reviewed
 - [Assets to be reviewed](https://github.com/hackforla/devops/wiki/Assets-to-be-Reviewed)
