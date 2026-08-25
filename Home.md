@@ -28,7 +28,7 @@ To get onto the calendar invites, send your email with your request to one of th
 - [Assets to be reviewed](https://github.com/hackforla/devops/wiki/Assets-to-be-Reviewed)
 
 ### Related Repos & Wikis
-- [DevOps-Security](https://github.com/hackforla/devops-security/wiki)
+- [DevOps-Security](https://github.com/hackforla/devops-security)
 - [Incubator](https://github.com/hackforla/incubator/wiki)
 
 # Decision Records
