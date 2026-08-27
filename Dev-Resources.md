@@ -9,7 +9,7 @@
 [Learn Git Branching](http://learngitbranching.js.org/) - Test your Git branching knowledge!
 
 ### Terraform
-[Terraform Up and Running](https://www.terraformupandrunning.com/#buy-now) - Widely considered one of the best starter guides to learning Terraform. Chapters 2, 3 and 4 are best for an introductory understanding. 
+[Terraform Up and Running](https://www.terraformupandrunning.com/#buy-now) - Widely considered one of the best starter guides to learning Terraform. Chapters 2, 3 and 4 are best for an introductory understanding.
 [Terraform In Action](https://www.oreilly.com/library/view/terraform-in-action/9781617296895/) - Newer than above; another widely respected document.
 
 #### Recommended Terraform YouTube Videos
