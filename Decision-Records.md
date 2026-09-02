@@ -9,6 +9,7 @@ DevOps Wiki Page to keep track of important researches, decisions made.
 ### Link to all the decision records
 - ✅ [Password Requirements Policy](https://github.com/hackforla/devops/wiki/DR-Password-Requirements-Policy) — raised as [devops-security#62](https://github.com/hackforla/devops-security/issues/62)
 - ✅ [Use it or lose it policy for IAM User Accounts](https://github.com/hackforla/devops/wiki/DR-Use-it-or-lose-it-policy-for-IAM-User-Accounts) — raised as [devops-security#65](https://github.com/hackforla/devops-security/issues/65)
+- ✅ [Machine-to-machine IAM scoping](https://github.com/hackforla/devops/wiki/DR-Machine-to-machine-IAM-scoping) — raised as [incubator#194](https://github.com/hackforla/incubator/issues/194)
 
 
 ### Link to all the decision record issues outstanding

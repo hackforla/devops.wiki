@@ -19,3 +19,4 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 ## Records
 - [Password Requirements Policy](https://github.com/hackforla/devops/wiki/DR-Password-Requirements-Policy)
 - [Use it or lose it policy for IAM User Accounts](https://github.com/hackforla/devops/wiki/DR-Use-it-or-lose-it-policy-for-IAM-User-Accounts)
+- [Machine-to-machine IAM scoping](https://github.com/hackforla/devops/wiki/DR-Machine-to-machine-IAM-scoping)
