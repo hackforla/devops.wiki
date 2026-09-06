@@ -32,4 +32,4 @@ A community lead is someone who can roll up their sleeves and work with others t
 * 1-2 hours of task work a _week_
 
 **Who to communicate your interest to**:
-Reach out to one of our [current leads](https://github.com/hackforla/devops/wiki/Community#ops-community-of-practice-cop-leads) via Slack or post your interest in the #ops Slack channel
+Reach out to one of our [current leads](https://github.com/hackforla/devops/wiki/Community#devops-community-of-practice-cop-leads) via Slack or post your interest in the #ops Slack channel
