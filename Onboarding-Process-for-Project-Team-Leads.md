@@ -11,7 +11,7 @@
 * Name of project's Slack channel(s)
   * ~#incubator~ - see #ops
 * Times/days of all your team's meetings
-  * We meet at the DevOps Community of Practice meeting, every Wednesday at 6:00pm PST
+  * We meet at the DevOps Community of Practice meeting — see [CoP Meetings](https://github.com/hackforla/devops/wiki/CoP-Meetings) for the time and which weeks we skip
 * Team roster link
   * [Team Roster](https://docs.google.com/spreadsheets/d/1j6l2cdyAEZ73NCXw0CwwMnh8tZda-oE7tu8usBwv4Bs/edit?gid=2032152864#gid=2032152864)
 * Name of project's 1password vault(s)

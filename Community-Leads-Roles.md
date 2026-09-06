@@ -25,9 +25,9 @@ A community lead is someone who can roll up their sleeves and work with others t
 * Editing GitHub wikis
 * Team communication
 
-**Time commitments: 2-3 hours a week**
+**Time commitments: 2-3 hours a week** (see [CoP Meetings](https://github.com/hackforla/devops/wiki/CoP-Meetings) for meeting times)
 * 1 50-minute DevOps CoP meeting a _week_ - Wednesdays
-* 1 25-minute DevOps CoP leads meeting a _week_ - Wednesdays
+* 1 25-minute DevOps CoP leads meeting a _week_ - Mondays
 * 1 50-minute HfLA CoP leads meeting a _month_ - First Wednesdays (rotating)
 * 1-2 hours of task work a _week_
 
