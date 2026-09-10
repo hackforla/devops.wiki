@@ -9,7 +9,7 @@ This is a record in the [Decision Records on Solutions Adopted](https://github.c
 - This matters more than an ordinary naming convention because **tag-based access control fails closed**. A resource whose tag is missing or wrong is not over-shared; it becomes unreachable. A wrong tag is an outage, not a leak.
 - The live state on 2026-09-01 showed the gap is real, not theoretical:
   - Five of eight ECR repositories carried their *repository* name as the tag value (`vrms-backend`) where the project is `vrms`, so a `vrms` role would have matched neither of its own repositories.
-  - **0 of 37 SSM parameters** carried the tag at all, despite the `secret` Terraform module setting one.
+  - ~~**0 of 37 SSM parameters** carried the tag at all, despite the `secret` Terraform module setting one.~~ **Struck 2026-09-09: this was wrong.** All 36 parameters carried the tag, and had since it was added to the `secret` module in [hackforla/incubator#140](https://github.com/hackforla/incubator/pull/140). The figure came from sweeping with `aws ssm list-tags-for-resource` in Git Bash, which rewrites any argument starting with `/` into a Windows path, so every call failed with `InvalidResourceId` and read as an untagged parameter. Corrected while auditing coverage in [hackforla/incubator#197](https://github.com/hackforla/incubator/issues/197); the surviving gaps are recorded there.
   - None of the ten ECS services, none of the three Cognito user pools, and none of the 18 IAM roles carried it.
 
 ### Potential Solution
